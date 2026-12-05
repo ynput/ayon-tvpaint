@@ -1,3 +1,4 @@
+from ayon_core.lib import MaterialSymbolsIcon
 from ayon_core.pipeline import CreatedInstance
 from ayon_tvpaint.api.plugin import TVPaintAutoCreator
 
@@ -7,7 +8,7 @@ class TVPaintReviewCreator(TVPaintAutoCreator):
     product_type = product_base_type
     identifier = "scene.review"
     label = "Review"
-    icon = "ei.video"
+    icon = MaterialSymbolsIcon("photo_library")
 
     settings_name = "create_review"
 
