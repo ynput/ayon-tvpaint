@@ -4,6 +4,7 @@ from ayon_server.types import ColorRGBA_uint8
 
 class CollectRenderInstancesModel(BaseSettingsModel):
     ignore_render_pass_transparency: bool = SettingsField(
+        False,
         title="Ignore Render Pass opacity"
     )
 
@@ -86,9 +87,9 @@ class ExtractConvertToEXRModel(BaseSettingsModel):
 
 class LoadImageDefaultModel(BaseSettingsModel):
     _layout = "expanded"
-    stretch: bool = SettingsField(title="Stretch")
-    timestretch: bool = SettingsField(title="TimeStretch")
-    preload: bool = SettingsField(title="Preload")
+    stretch: bool = SettingsField(False, title="Stretch")
+    timestretch: bool = SettingsField(False, title="TimeStretch")
+    preload: bool = SettingsField(False, title="Preload")
 
 
 class LoadImageModel(BaseSettingsModel):
