@@ -16,7 +16,7 @@ class ProductTypeItemModel(BaseSettingsModel):
 
 class CreateWorkfileModel(BaseSettingsModel):
     enabled: bool = SettingsField(True)
-    default_variant: str = SettingsField(title="Default variant")
+    default_variant: str = SettingsField("", title="Default variant")
     default_variants: list[str] = SettingsField(
         default_factory=list, title="Default variants")
 
@@ -24,7 +24,7 @@ class CreateWorkfileModel(BaseSettingsModel):
 class CreateReviewModel(BaseSettingsModel):
     enabled: bool = SettingsField(True)
     active_on_create: bool = SettingsField(True, title="Active by default")
-    default_variant: str = SettingsField(title="Default variant")
+    default_variant: str = SettingsField("", title="Default variant")
     default_variants: list[str] = SettingsField(
         default_factory=list, title="Default variants")
 
@@ -33,8 +33,8 @@ class CreateRenderSceneModel(BaseSettingsModel):
     enabled: bool = SettingsField(True)
     active_on_create: bool = SettingsField(True, title="Active by default")
     mark_for_review: bool = SettingsField(True, title="Review by default")
-    default_pass_name: str = SettingsField(title="Default beauty pass")
-    default_variant: str = SettingsField(title="Default variant")
+    default_pass_name: str = SettingsField("", title="Default beauty pass")
+    default_variant: str = SettingsField("", title="Default variant")
     default_variants: list[str] = SettingsField(
         default_factory=list, title="Default variants")
     product_type: str = SettingsField(
@@ -50,8 +50,8 @@ class CreateRenderSceneModel(BaseSettingsModel):
 
 class CreateRenderLayerModel(BaseSettingsModel):
     mark_for_review: bool = SettingsField(True, title="Review by default")
-    default_pass_name: str = SettingsField(title="Default beauty pass")
-    default_variant: str = SettingsField(title="Default variant")
+    default_pass_name: str = SettingsField("", title="Default beauty pass")
+    default_variant: str = SettingsField("", title="Default variant")
     default_variants: list[str] = SettingsField(
         default_factory=list, title="Default variants")
     product_type_items: list[ProductTypeItemModel] = SettingsField(
@@ -77,7 +77,7 @@ class LayerNameTemplateModel(BaseSettingsModel):
 
 class CreateRenderPassModel(BaseSettingsModel):
     mark_for_review: bool = SettingsField(True, title="Review by default")
-    default_variant: str = SettingsField(title="Default variant")
+    default_variant: str = SettingsField("", title="Default variant")
     default_variants: list[str] = SettingsField(
         default_factory=list, title="Default variants"
     )
@@ -133,8 +133,8 @@ class AutoDetectCreateRenderModel(BaseSettingsModel):
     """
 
     enabled: bool = SettingsField(False)
-    allow_group_rename: bool = SettingsField(title="Allow group rename")
-    group_name_template: str = SettingsField(title="Group name template")
+    allow_group_rename: bool = SettingsField(False, title="Allow group rename")
+    group_name_template: str = SettingsField("", title="Group name template")
     group_idx_offset: int = SettingsField(
         10, title="Group index Offset", ge=1
     )

@@ -19,6 +19,7 @@ class TvpaintSettings(BaseSettingsModel):
         title="Color Management (ImageIO)"
     )
     stop_timer_on_application_exit: bool = SettingsField(
+        False,
         title="Stop timer on application exit")
     create: CreatePluginsModel = SettingsField(
         default_factory=CreatePluginsModel,
