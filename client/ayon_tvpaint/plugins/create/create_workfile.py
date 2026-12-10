@@ -1,3 +1,4 @@
+from ayon_core.lib import MaterialSymbolsIcon
 from ayon_core.pipeline import CreatedInstance
 from ayon_tvpaint.api.plugin import TVPaintAutoCreator
 
@@ -7,7 +8,7 @@ class TVPaintWorkfileCreator(TVPaintAutoCreator):
     product_type = product_base_type
     identifier = "workfile"
     label = "Workfile"
-    icon = "fa.file-o"
+    icon = MaterialSymbolsIcon("home_repair_service")
     settings_name = "create_workfile"
 
     def create(self):
