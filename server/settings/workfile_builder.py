@@ -25,5 +25,5 @@ class WorkfileBuilderPlugin(BaseSettingsModel):
     )
 
     custom_templates: list[CustomBuilderTemplate] = SettingsField(
-        default_factory=CustomBuilderTemplate
+        default_factory=list
     )
