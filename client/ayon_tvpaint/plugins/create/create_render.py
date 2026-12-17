@@ -45,6 +45,7 @@ from ayon_core.lib import (
     EnumDef,
     TextDef,
     BoolDef,
+    MaterialSymbolsIcon,
 )
 from ayon_core.pipeline.create import (
     CreatedInstance,
@@ -124,7 +125,7 @@ class CreateRenderlayer(TVPaintCreator):
     product_type = product_base_type
     product_template_product_base_type = "renderLayer"
     identifier = "render.layer"
-    icon = "fa5.images"
+    icon = MaterialSymbolsIcon("photo_library")
 
     # George script to change color group
     # 'name' is expected to be wrapped with 'george_string'
@@ -417,7 +418,7 @@ class CreateRenderPass(TVPaintCreator):
     product_template_product_base_type = "renderPass"
     identifier = "render.pass"
     label = "Render Pass"
-    icon = "fa5.image"
+    icon = MaterialSymbolsIcon("photo_library")
     description = "Mark selected TVPaint layers as pass of Render Layer."
     detailed_description = RENDER_PASS_DETAILED_DESCRIPTIONS
     settings_name = "create_render_pass"
@@ -975,6 +976,7 @@ class TVPaintAutoDetectRenderCreator(TVPaintCreator):
     product_type = product_base_type
     label = "Render Layer/Passes"
     identifier = "render.auto.detect.creator"
+    icon = MaterialSymbolsIcon("photo_library")
     order = CreateRenderPass.order + 10
     settings_name = "auto_detect_render"
     description = (
@@ -1419,7 +1421,7 @@ class TVPaintSceneRenderCreator(TVPaintAutoCreator):
     product_template_product_base_type = "renderScene"
     identifier = "render.scene"
     label = "Scene Render"
-    icon = "fa.file-image-o"
+    icon = MaterialSymbolsIcon("photo_library")
 
     settings_name = "create_render_scene"
 
